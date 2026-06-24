@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vikash Gupta — Backend Developer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <span class="tag">vikash@gupta:~$</span>
+    <div class="navlinks">
+      <a href="#about">about</a>
+      <a href="#experience">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#skills">skills</a>
+      <a href="#contact">contact</a>
+    </div>
+    <span class="status"><span class="dot"></span>open to work</span>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero" style="border-top:none;">
+    <div class="hero-top">
+      <div class="avatar">
+        <img src="" alt="Vikash Gupta" id="avatarImg">
+        <span id="avatarFallback">V</span>
+      </div>
+      <div>
+        <h1 class="hero-name">Vikash Gupta</h1>
+        <div class="hero-role">Backend Software Developer — Java / Spring Boot</div>
+      </div>
+    </div>
+
+    <div class="term">
+      <div class="term-head">
+        <div class="term-dot" style="background:#FF5F56;"></div>
+        <div class="term-dot" style="background:#FFBD2E;"></div>
+        <div class="term-dot" style="background:#27C93F;"></div>
+        <span>whoami.sh</span>
+      </div>
+      <div class="term-body" id="termBody"></div>
+    </div>
+
+    <p class="hero-desc">
+      B.Tech CS (AI) student building event-driven backend systems with Spring Boot, Kafka, and Redis.
+      Three Chrome extensions shipped to real users. 400+ DSA problems solved. Looking for a backend
+      or full-stack internship / full-time role.
+    </p>
+    <div class="hero-links">
+      <a class="pill primary" href="mailto:vikashmau950@gmail.com">email me</a>
+      <a class="pill" href="https://github.com/vikashwin" target="_blank" rel="noopener">github</a>
+      <a class="pill" href="https://www.linkedin.com/in/vikash-gupta-7007612b9/" target="_blank" rel="noopener">linkedin</a>
+      <a class="pill" href="https://leetcode.com/u/the_vikash/" target="_blank" rel="noopener">leetcode</a>
+      <a class="pill" href="https://3d-wallpaper.netlify.app/" target="_blank" rel="noopener">3d gallery demo</a>
+    </div>
+  </section>
+
+  <!-- ABOUT / EDUCATION -->
+  <section id="about" class="reveal">
+    <div class="route"><span class="verb">GET</span> /about</div>
+    <div class="sec-title">About</div>
+    <div class="bio-card">
+      <p class="prose">
+        I'm a Computer Science (AI) undergraduate at ABES Institute of Technology, graduating in 2027,
+        focused on backend engineering. My work centers on Java and Spring Boot, with hands-on use of
+        Kafka for event-driven messaging, Redis for caching, and both SQL and NoSQL databases in production-style
+        setups. Outside of coursework, I've shipped three Chrome extensions to real users and solved
+        400+ DSA problems on LeetCode (1400+ rating). I'm currently looking for a backend or full-stack
+        internship, or a full-time SDE role, where I can keep building systems that hold up under real usage.
+      </p>
+    </div>
+
+    <div class="sec-title" style="margin-top:36px;">Education</div>
+    <dl class="kv">
+      <dt>institute</dt><dd><b>ABES Institute of Technology</b>, Ghaziabad, Uttar Pradesh</dd>
+      <dt>program</dt><dd>B.Tech, Computer Science (AI) — CGPA 7.56</dd>
+      <dt>duration</dt><dd>Sep 2023 — June 2027</dd>
+      <dt>coursework</dt><dd>Data Structures &amp; Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Machine Learning, System Design</dd>
+    </dl>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="reveal">
+    <div class="route"><span class="verb">GET</span> /experience</div>
+    <div class="sec-title">Experience</div>
+
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="card-title">Java Programming Intern</div>
+          <div class="card-org">SyntecxHub · Remote</div>
+        </div>
+        <div class="card-meta">Jun 2026 – Jul 2026</div>
+      </div>
+      <div class="card-body">
+        <ul>
+          <li>Built RESTful CRUD APIs (Express, Mongoose, MongoDB) with input validation and a JWT-based authentication system using bcrypt password hashing.</li>
+          <li>Designed a notes-and-users data model with Mongoose population, enforcing per-user ownership on all note operations.</li>
+          <li>Implemented role-based access control (admin/user) via JWT middleware, with admin-only endpoints to block/promote users.</li>
+        </ul>
+      </div>
+      <div class="card-stack">
+        <span class="tag-chip">Express</span><span class="tag-chip">Mongoose</span><span class="tag-chip">MongoDB</span><span class="tag-chip">JWT</span><span class="tag-chip">bcrypt</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="card-title">Incoming Intern — Infosys Springboard 7.0</div>
+          <div class="card-org">Infosys · Batch 2</div>
+          <span class="badge pending">pending verification</span>
+        </div>
+        <div class="card-meta">Expected Jul 2026</div>
+      </div>
+      <div class="card-body">
+        Selected for Infosys Springboard Internship 7.0 (Batch 2); onboarding contingent on final document verification.
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="card-title">Campus Ambassador</div>
+          <div class="card-org">Unstop · Remote</div>
+        </div>
+        <div class="card-meta">Feb 2025 – Present</div>
+      </div>
+      <div class="card-body">
+        <ul>
+          <li>Represented Unstop to 1000+ students at ABES Institute of Technology, driving awareness of tech competitions and hackathons.</li>
+          <li>Ran 5+ on-ground and digital outreach campaigns, lifting competition participation by ~35%.</li>
+          <li>Coordinated promotion of SIH, CodeVita, and GFG contests, directly contributing to higher registrations.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="reveal">
+    <div class="route"><span class="verb">GET</span> /projects</div>
+    <div class="sec-title">Projects</div>
+
+    <div class="featured">
+      <div class="featured-title">Enterprise E-Commerce Backend</div>
+      <div class="featured-sub">Spring Boot · microservice-style backend · 2026</div>
+      <p class="featured-desc">
+        A production-style e-commerce backend with modular Spring Boot services for catalog, orders, and
+        inventory, secured with JWT-based role authorization. Built on Spring Data JPA/Hibernate over
+        PostgreSQL, with Redis for caching and Kafka for asynchronous order-event processing —
+        containerized with Docker.
+      </p>
+      <div class="arch-row">
+        <span class="arch-chip"><span class="ico"></span>Spring Boot</span>
+        <span class="arch-chip"><span class="ico"></span>PostgreSQL</span>
+        <span class="arch-chip"><span class="ico"></span>Redis</span>
+        <span class="arch-chip"><span class="ico"></span>Kafka</span>
+        <span class="arch-chip"><span class="ico"></span>Docker</span>
+        <span class="arch-chip"><span class="ico"></span>JWT Auth</span>
+      </div>
+      <div class="card-links">
+        <a href="https://github.com/vikashwin/Enterprise-Ecommerce-Backend.git" target="_blank" rel="noopener">→ view source on GitHub</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="card-title">Journal App</div>
+          <span class="badge live">shipped</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <ul>
+          <li>Architected a RESTful backend with JWT authentication, Kafka for async events, and Redis caching — cut API response time by 30%.</li>
+          <li>Enforced code quality with SonarQube and JUnit, holding zero critical code smells.</li>
+        </ul>
+      </div>
+      <div class="card-stack">
+        <span class="tag-chip">Java</span><span class="tag-chip">Spring Boot</span><span class="tag-chip">MongoDB</span><span class="tag-chip">JWT</span><span class="tag-chip">Kafka</span><span class="tag-chip">Redis</span>
+      </div>
+      <div class="card-links">
+        <a href="https://github.com/vikashwin/JournalApp.git" target="_blank" rel="noopener">→ source</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head-row">
+        <div class="proj-media" id="scraperMedia">
+          <img src="https://lh3.googleusercontent.com/h7ZT848z-aZIG2QasNoYUJlfGminps5bi2kxkrEBBKz7U1nafH7UUJRepDWOxD-6pDIVP54gSzVXsxTGGyTbcRSQ=s120" alt="" loading="lazy" onerror="this.style.display='none'; this.parentElement.querySelector('.media-fallback').style.display='flex';">
+          <span class="media-fallback" style="display:none;font-family:var(--mono);color:var(--accent);font-size:20px;width:100%;height:100%;align-items:center;justify-content:center;">🔍</span>
+        </div>
+        <div style="flex:1;">
+          <div class="card-top" style="margin-bottom:0;">
+            <div>
+              <div class="card-title">Advanced Web Scraper</div>
+              <span class="badge live">published</span>
+            </div>
+          </div>
+          <div class="card-body" style="margin-top:10px;">
+            Chrome extension for structured data extraction using CSS selectors — cut manual extraction effort by 60%.
+          </div>
+          <div class="stat-line">
+            <span class="stat-pill"><b>50+</b> installs</span>
+            <span class="stat-pill"><b>71</b> active users</span>
+            <span class="stat-pill"><b>4.3★</b> rating</span>
+          </div>
+        </div>
+      </div>
+      <div class="card-stack">
+        <span class="tag-chip">JavaScript</span><span class="tag-chip">Chrome API</span>
+      </div>
+      <div class="card-links">
+        <a href="https://chromewebstore.google.com/detail/advanced-web-scraper/hcjclogjfcffbbbciifobjjhkimgojbd" target="_blank" rel="noopener">→ chrome store</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head-row">
+        <div class="proj-media">
+          <span id="pdfIconFallback" style="font-family:var(--mono);color:var(--text-faint);font-size:11px;">PDF</span>
+        </div>
+        <div style="flex:1;">
+          <div class="card-top" style="margin-bottom:0;">
+            <div>
+              <div class="card-title">ChatGPT to PDF Converter</div>
+              <span class="badge live">published</span>
+            </div>
+          </div>
+          <div class="card-body" style="margin-top:10px;">
+            Chrome extension that converts ChatGPT conversations into formatted PDFs with an optimized layout engine.
+          </div>
+        </div>
+      </div>
+      <div class="card-stack">
+        <span class="tag-chip">JavaScript</span><span class="tag-chip">Chrome API</span>
+      </div>
+      <div class="card-links">
+        <a href="https://chromewebstore.google.com/detail/chatgpt-to-pdf-converter/ighjhkllbngcmhjjkhoaaphmgameiiio" target="_blank" rel="noopener">→ chrome store</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head-row">
+        <div class="proj-media">
+          <span id="vaultIconFallback" style="font-family:var(--mono);color:var(--text-faint);font-size:18px;">🔒</span>
+        </div>
+        <div style="flex:1;">
+          <div class="card-top" style="margin-bottom:0;">
+            <div>
+              <div class="card-title">FormVault</div>
+              <span class="badge live">published</span>
+            </div>
+          </div>
+          <div class="card-body" style="margin-top:10px;">
+            Secure Chrome extension using AES encryption with password protection and one-click clipboard support.
+          </div>
+        </div>
+      </div>
+      <div class="card-stack">
+        <span class="tag-chip">JavaScript</span><span class="tag-chip">CryptoJS</span><span class="tag-chip">Chrome API</span>
+      </div>
+      <div class="card-links">
+        <a href="https://chromewebstore.google.com/detail/formvault/fbgaopjljkgbcjkdgblolejopfdgeafd" target="_blank" rel="noopener">→ chrome store</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="card-title">3D Rotating Gallery</div>
+          <span class="badge live">deployed</span>
+        </div>
+      </div>
+      <div class="card-body">
+        Interactive 3D wallpaper gallery with custom image uploads and synced background audio playback.
+      </div>
+      <div class="card-links">
+        <a href="https://3d-wallpaper.netlify.app/" target="_blank" rel="noopener">→ live demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="reveal">
+    <div class="route"><span class="verb">GET</span> /skills</div>
+    <div class="sec-title">Technical Skills</div>
+    <div class="skill-grid">
+      <div class="skill-row">
+        <div class="skill-label">languages</div>
+        <div class="skill-vals">
+          <span class="skill-chip">Java 21</span><span class="skill-chip">Python</span><span class="skill-chip">JavaScript</span><span class="skill-chip">SQL</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">frameworks</div>
+        <div class="skill-vals">
+          <span class="skill-chip">Spring Boot</span><span class="skill-chip">Spring Security</span><span class="skill-chip">Spring Data JPA</span><span class="skill-chip">Spring MVC</span><span class="skill-chip">Hibernate</span><span class="skill-chip">Django</span><span class="skill-chip">ReactJS</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">data</div>
+        <div class="skill-vals">
+          <span class="skill-chip">PostgreSQL</span><span class="skill-chip">MySQL</span><span class="skill-chip">MongoDB</span><span class="skill-chip">Kafka</span><span class="skill-chip">Redis</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">api &amp; security</div>
+        <div class="skill-vals">
+          <span class="skill-chip">REST API</span><span class="skill-chip">Microservices</span><span class="skill-chip">JWT</span><span class="skill-chip">OAuth2</span><span class="skill-chip">AES</span><span class="skill-chip">Swagger/OpenAPI</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">testing</div>
+        <div class="skill-vals">
+          <span class="skill-chip">JUnit</span><span class="skill-chip">Mockito</span><span class="skill-chip">Integration Testing</span><span class="skill-chip">Postman</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">devops</div>
+        <div class="skill-vals">
+          <span class="skill-chip">Docker</span><span class="skill-chip">Kubernetes</span><span class="skill-chip">CI/CD</span><span class="skill-chip">GitHub Actions</span><span class="skill-chip">AWS S3</span><span class="skill-chip">Linux</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">practices</div>
+        <div class="skill-vals">
+          <span class="skill-chip">Design Patterns</span><span class="skill-chip">SOLID</span><span class="skill-chip">Clean Code</span><span class="skill-chip">Event-Driven Arch.</span><span class="skill-chip">DSA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="reveal">
+    <div class="route"><span class="verb">GET</span> /achievements</div>
+    <div class="sec-title">Achievements</div>
+
+    <div class="stat-grid">
+      <div class="stat"><div class="stat-num">1400+</div><div class="stat-label">LeetCode rating</div></div>
+      <div class="stat"><div class="stat-num">400+</div><div class="stat-label">DSA problems</div></div>
+      <div class="stat"><div class="stat-num">3</div><div class="stat-label">Chrome extensions live</div></div>
+    </div>
+
+    <div class="ach-list">
+      <div class="ach-item"><span class="mark">›</span> Runner-up, GBU Hackathon</div>
+      <div class="ach-item"><span class="mark">›</span> Participant — Smart India Hackathon (SIH) 2025 and TCS CodeVita</div>
+      <div class="ach-item"><span class="mark">›</span> Advanced Web Scraper: 50+ installs, 71 active users, 4.3★ rating on Chrome Web Store</div>
+      <div class="ach-item"><span class="mark">›</span> Certifications — Spring Boot, DSA (Java), Python, DBMS, Cisco Networking</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="reveal">
+    <div class="route"><span class="verb">POST</span> /contact</div>
+    <div class="contact-box">
+      <div class="sec-title">Let's build something</div>
+      <p class="prose">Open to backend and full-stack internships, and full-time SDE roles. Reach out — I reply fast.</p>
+      <div class="contact-row">
+        <a class="pill primary" href="mailto:vikashmau950@gmail.com">vikashmau950@gmail.com</a>
+        <a class="pill" href="tel:+916387100313">+91-6387100313</a>
+        <a class="pill" href="https://github.com/vikashwin" target="_blank" rel="noopener">github.com/vikashwin</a>
+        <a class="pill" href="https://www.linkedin.com/in/vikash-gupta-7007612b9/" target="_blank" rel="noopener">linkedin</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>built &amp; deployed by Vikash Gupta · status 200 OK</footer>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
